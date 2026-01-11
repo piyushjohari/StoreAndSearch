@@ -1,0 +1,5 @@
+fastapi
+requests
+numpy
+sentence-transformers
+chromadb
